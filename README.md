@@ -1,6 +1,5 @@
-Refactoring
-===========
+# Refactoring
 
-sample project for refactoring  
-  
-30秒の間に何回猫を鳴かせる事が出来るかを競う、モグラたたき的なゲームになっています。
+[日本語](README.ja.md)
+
+A sample project for practicing refactoring. Tap the cats as they appear and see how many times you can make them meow in 30 seconds.
